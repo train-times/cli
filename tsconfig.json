@@ -1,4 +1,4 @@
 {
   "extends": "@gameroman/config/ts",
-  "compilerOptions": { "types": ["bun"] }
+  "compilerOptions": { "types": ["node"] }
 }
